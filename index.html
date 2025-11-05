@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filter Table</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <input type="search" class="search" id="first" placeholder="company" />
+      <input type="search" class="search2" id="second" placeholder="car" />
+      <button onclick="add()">ADD</button>
+      <input type="search" class="search2" id="search" placeholder="search" onkeyup="searchTable()" />
+
+
+      <table id="table">
+        <tr>
+          <th>Company</th>
+          <th>Car</th>
+        </tr>
+        <tr>
+          <td>Toyota</td>
+          <td>Corolla</td>
+        </tr>
+        <tr>
+          <td>BMW</td>
+          <td>Series 5 M Package</td>
+        </tr>
+        <tr>
+          <td>Honda</td>
+          <td>Civic</td>
+        </tr>
+        <tr>
+          <td>Hyundai</td>
+          <td>Elantra</td>
+        </tr>
+      </table>
+
+    </section>
+    <script src="app.js"></script>
+  </body>
+</html>
